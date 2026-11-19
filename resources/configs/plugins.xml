@@ -10,5 +10,6 @@
         <PluginSm2CsrVerify load="true" />
         <PluginP7bCertificateChain load="true" />
         <PluginCertificateChainParser load="true" />
+        <PluginPfxParser load="true" />
 	</Test>
 </Plugins>
